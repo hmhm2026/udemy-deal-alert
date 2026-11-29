@@ -164,6 +164,18 @@
   {
    "t": "70-497 Software Testing with Visual: 6 Practice Exams",
    "s": "real.discount"
+  },
+  {
+   "t": "CTAL-TA SYLL2012 ISTQB Certified Tester: 6 Practice Exams",
+   "s": "real.discount"
+  },
+  {
+   "t": "CTAL-TM SYLL2012 ISTQB Certified Tester: 6 Practice Exams",
+   "s": "real.discount"
+  },
+  {
+   "t": "CTFL 001 ISTQB Certified Tester: 6 Practice Exams",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-11-23",
@@ -360,6 +372,21 @@
    "t": "70-497 Software Testing with Visual: 6 Practice Exams",
    "o": "sent",
    "at": "2026-11-29T10:30+00:00"
+  },
+  "ctal-ta-syll2012-istqb-certified-tester-6-practice-exams|NOV26-7448485": {
+   "t": "CTAL-TA SYLL2012 ISTQB Certified Tester: 6 Practice Exams",
+   "o": "sent",
+   "at": "2026-11-29T10:35+00:00"
+  },
+  "ctal-tm-syll2012-istqb-certified-tester-6-practice-exams|NOV26-7448499": {
+   "t": "CTAL-TM SYLL2012 ISTQB Certified Tester: 6 Practice Exams",
+   "o": "sent",
+   "at": "2026-11-29T10:35+00:00"
+  },
+  "ctfl-001-istqb-certified-tester-6-practice-exams|NOV26-7448501": {
+   "t": "CTFL 001 ISTQB Certified Tester: 6 Practice Exams",
+   "o": "sent",
+   "at": "2026-11-29T10:35+00:00"
   }
  }
 }

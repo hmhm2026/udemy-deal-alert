@@ -31,9 +31,9 @@
    "last_error": ""
   },
   "comidoc": {
-   "fails": 0,
+   "fails": 1,
    "alerted": false,
-   "last_error": ""
+   "last_error": "returned 0 items"
   }
  },
  "sent": [
@@ -175,6 +175,10 @@
   },
   {
    "t": "CTFL 001 ISTQB Certified Tester: 6 Practice Exams",
+   "s": "real.discount"
+  },
+  {
+   "t": "HP0-M47 HP Functional Testing 11.x: 6 Practice Exams",
    "s": "real.discount"
   }
  ],
@@ -387,6 +391,11 @@
    "t": "CTFL 001 ISTQB Certified Tester: 6 Practice Exams",
    "o": "sent",
    "at": "2026-11-29T10:35+00:00"
+  },
+  "hp0-m47-hp-functional-testing-11-x-6-practice-exams|NOV26-7444511": {
+   "t": "HP0-M47 HP Functional Testing 11.x: 6 Practice Exams",
+   "o": "sent",
+   "at": "2026-11-29T11:00+00:00"
   }
  }
 }

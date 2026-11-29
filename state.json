@@ -1,7 +1,7 @@
 {
  "health": {
   "realdiscount": {
-   "fails": 6,
+   "fails": 7,
    "alerted": false,
    "last_error": "HTTP 503 from cdn.real.discount"
   },

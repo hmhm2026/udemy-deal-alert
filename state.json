@@ -31,7 +31,7 @@
    "last_error": ""
   },
   "comidoc": {
-   "fails": 1,
+   "fails": 2,
    "alerted": false,
    "last_error": "returned 0 items"
   }
@@ -179,6 +179,14 @@
   },
   {
    "t": "HP0-M47 HP Functional Testing 11.x: 6 Practice Exams",
+   "s": "real.discount"
+  },
+  {
+   "t": "EX0-113 TMap NEXT Test Engineer: 6 Practice Exams",
+   "s": "real.discount"
+  },
+  {
+   "t": "TMPTE TMap NEXTA Test Engineer: 6 Practice Exams",
    "s": "real.discount"
   }
  ],
@@ -396,6 +404,16 @@
    "t": "HP0-M47 HP Functional Testing 11.x: 6 Practice Exams",
    "o": "sent",
    "at": "2026-11-29T11:00+00:00"
+  },
+  "ex0-113-tmap-next-test-engineer-6-practice-exams|NOV26-7443915": {
+   "t": "EX0-113 TMap NEXT Test Engineer: 6 Practice Exams",
+   "o": "sent",
+   "at": "2026-11-29T11:05+00:00"
+  },
+  "tmpte-tmap-nexta-test-engineer-6-practice-exams|NOV26-7443963": {
+   "t": "TMPTE TMap NEXTA Test Engineer: 6 Practice Exams",
+   "o": "sent",
+   "at": "2026-11-29T11:05+00:00"
   }
  }
 }

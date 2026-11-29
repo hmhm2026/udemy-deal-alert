@@ -31,7 +31,7 @@
    "last_error": ""
   },
   "comidoc": {
-   "fails": 16,
+   "fails": 17,
    "alerted": true,
    "last_error": "returned 0 items"
   }
@@ -187,6 +187,10 @@
   },
   {
    "t": "TMPTE TMap NEXTA Test Engineer: 6 Practice Exams",
+   "s": "real.discount"
+  },
+  {
+   "t": "QA Automation Testing: Selenium, Cypress & API Exams",
    "s": "real.discount"
   }
  ],
@@ -414,6 +418,11 @@
    "t": "TMPTE TMap NEXTA Test Engineer: 6 Practice Exams",
    "o": "sent",
    "at": "2026-11-29T11:05+00:00"
+  },
+  "qa-automation-testing-selenium-cypress-api-exams|4F79ED32DE4BE4CB794A": {
+   "t": "QA Automation Testing: Selenium, Cypress & API Exams",
+   "o": "sent",
+   "at": "2026-11-29T12:20+00:00"
   }
  }
 }

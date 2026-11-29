@@ -1,9 +1,9 @@
 {
  "health": {
   "realdiscount": {
-   "fails": 4,
+   "fails": 0,
    "alerted": false,
-   "last_error": "The read operation timed out"
+   "last_error": ""
   },
   "courson": {
    "fails": 0,

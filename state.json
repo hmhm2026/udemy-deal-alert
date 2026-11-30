@@ -56,6 +56,10 @@
   {
    "t": "[Nuevo] ISTQB® Certified Tester - AI Testing (CT-AI)",
    "s": "real.discount"
+  },
+  {
+   "t": "Introduction To Software Testing Concepts",
+   "s": "courson"
   }
  ],
  "last_summary": "2026-11-30",
@@ -92,6 +96,16 @@
    "t": "[Nuevo] ISTQB® Certified Tester - AI Testing (CT-AI)",
    "o": "sent",
    "at": "2026-11-30T13:00+00:00"
+  },
+  "introduction-to-software-testing-concepts|AA10C1C1D83F216A66A0": {
+   "t": "Introduction To Software Testing Concepts",
+   "o": "sent",
+   "at": "2026-11-30T20:35+00:00"
+  },
+  "tg:Coursevania/101502": {
+   "t": "Manual Software Testing + ISTQB Interview Q&A Guide",
+   "o": "expired",
+   "at": "2026-11-30T20:35+00:00"
   }
  }
 }

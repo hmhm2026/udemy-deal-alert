@@ -36,7 +36,12 @@
    "last_error": ""
   }
  },
- "sent": [],
+ "sent": [
+  {
+   "t": "[Nuevo] ISTQB® Certified Tester Foundation Level - Agile",
+   "s": "real.discount"
+  }
+ ],
  "last_summary": "2026-11-30",
  "kw_add": [],
  "kw_remove": [],
@@ -46,5 +51,11 @@
  "await_until": "",
  "min_rating": null,
  "min_students": null,
- "stats_refs": {}
+ "stats_refs": {
+  "nuevo-istqb-certified-tester-foundation-level-agile|5847CC5C18A8416B3B6E": {
+   "t": "[Nuevo] ISTQB® Certified Tester Foundation Level - Agile",
+   "o": "sent",
+   "at": "2026-11-30T11:30+00:00"
+  }
+ }
 }

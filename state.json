@@ -40,6 +40,10 @@
   {
    "t": "[Nuevo] ISTQB® Certified Tester Foundation Level - Agile",
    "s": "real.discount"
+  },
+  {
+   "t": "[Nuevo] ISTQB® Certified Tester Foundation Level (CTFL)",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-11-30",
@@ -56,6 +60,11 @@
    "t": "[Nuevo] ISTQB® Certified Tester Foundation Level - Agile",
    "o": "sent",
    "at": "2026-11-30T11:30+00:00"
+  },
+  "nuevo-istqb-certified-tester-foundation-level-ctfl|0947955F503BBD043719": {
+   "t": "[Nuevo] ISTQB® Certified Tester Foundation Level (CTFL)",
+   "o": "sent",
+   "at": "2026-11-30T11:45+00:00"
   }
  }
 }

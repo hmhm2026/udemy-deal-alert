@@ -228,6 +228,10 @@
   {
    "t": "QA Automation & SDET: Master Technical Interviews",
    "s": "real.discount"
+  },
+  {
+   "t": "Selenium Webdriver with Java & TestNG Testing Framework",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-11-23",
@@ -514,6 +518,11 @@
    "t": "QA Automation & SDET: Master Technical Interviews",
    "o": "sent",
    "at": "2026-11-30T04:40+00:00"
+  },
+  "selenium-webdriver-with-java-testng-testing-framework|D99D82F320E15BA6E01A": {
+   "t": "Selenium Webdriver with Java & TestNG Testing Framework",
+   "o": "sent",
+   "at": "2026-11-30T06:30+00:00"
   }
  }
 }

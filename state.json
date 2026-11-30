@@ -21,7 +21,7 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 12,
+   "fails": 13,
    "alerted": true,
    "last_error": "HTTP 525 from idownloadcoupon.com"
   },

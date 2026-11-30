@@ -21,9 +21,9 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 19,
-   "alerted": true,
-   "last_error": "HTTP 525 from idownloadcoupon.com"
+   "fails": 0,
+   "alerted": false,
+   "last_error": ""
   },
   "telegram": {
    "fails": 0,

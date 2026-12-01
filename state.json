@@ -64,6 +64,10 @@
   {
    "t": "The Real Power of Penetration Testing Unveiled",
    "s": "real.discount"
+  },
+  {
+   "t": "Mastering Application Security Testing and Debugging",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-11-30",
@@ -115,6 +119,11 @@
    "t": "The Real Power of Penetration Testing Unveiled",
    "o": "sent",
    "at": "2026-12-01T05:30+00:00"
+  },
+  "mastering-application-security-testing-and-debugging|NOV26-FREE1": {
+   "t": "Mastering Application Security Testing and Debugging",
+   "o": "sent",
+   "at": "2026-12-01T05:35+00:00"
   }
  }
 }

@@ -31,7 +31,7 @@
    "last_error": ""
   },
   "comidoc": {
-   "fails": 54,
+   "fails": 55,
    "alerted": true,
    "last_error": "returned 0 items"
   }

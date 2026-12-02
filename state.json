@@ -31,7 +31,7 @@
    "last_error": ""
   },
   "comidoc": {
-   "fails": 1,
+   "fails": 2,
    "alerted": false,
    "last_error": "returned 0 items"
   }
@@ -67,6 +67,10 @@
   },
   {
    "t": "Mastering Application Security Testing and Debugging",
+   "s": "real.discount"
+  },
+  {
+   "t": "Agentic AI Red Teaming: Hands-On Security Testing",
    "s": "real.discount"
   }
  ],
@@ -129,6 +133,11 @@
    "t": "Mastering Application Security Testing and Debugging",
    "o": "expired",
    "at": "2026-12-01T05:45+00:00"
+  },
+  "agentic-ai-red-teaming-hands-on-security-testing|DECFREE03": {
+   "t": "Agentic AI Red Teaming: Hands-On Security Testing",
+   "o": "sent",
+   "at": "2026-12-02T19:20+00:00"
   }
  }
 }

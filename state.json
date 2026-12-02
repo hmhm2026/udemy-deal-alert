@@ -31,7 +31,7 @@
    "last_error": ""
   },
   "comidoc": {
-   "fails": 10,
+   "fails": 11,
    "alerted": false,
    "last_error": "returned 0 items"
   }
@@ -79,6 +79,10 @@
   },
   {
    "t": "AI-Powered SDLC: Vibe Coding to Agentic Engineering",
+   "s": "real.discount"
+  },
+  {
+   "t": "AI Browser Agents with Python & Playwright",
    "s": "real.discount"
   }
  ],
@@ -161,6 +165,11 @@
    "t": "AI-Powered SDLC: Vibe Coding to Agentic Engineering",
    "o": "sent",
    "at": "2026-12-02T19:50+00:00"
+  },
+  "ai-browser-agents-with-python-playwright|DECFREE03": {
+   "t": "AI Browser Agents with Python & Playwright",
+   "o": "sent",
+   "at": "2026-12-02T20:05+00:00"
   }
  }
 }

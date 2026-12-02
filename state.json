@@ -31,7 +31,7 @@
    "last_error": ""
   },
   "comidoc": {
-   "fails": 3,
+   "fails": 4,
    "alerted": false,
    "last_error": "returned 0 items"
   }
@@ -71,6 +71,10 @@
   },
   {
    "t": "Agentic AI Red Teaming: Hands-On Security Testing",
+   "s": "real.discount"
+  },
+  {
+   "t": "Ethical Hacking & Penetration Testing with AI",
    "s": "real.discount"
   }
  ],
@@ -138,6 +142,11 @@
    "t": "Agentic AI Red Teaming: Hands-On Security Testing",
    "o": "sent",
    "at": "2026-12-02T19:20+00:00"
+  },
+  "ethical-hacking-penetration-testing-with-ai|DECFREE03": {
+   "t": "Ethical Hacking & Penetration Testing with AI",
+   "o": "sent",
+   "at": "2026-12-02T19:30+00:00"
   }
  }
 }

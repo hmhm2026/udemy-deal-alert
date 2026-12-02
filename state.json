@@ -31,7 +31,7 @@
    "last_error": ""
   },
   "comidoc": {
-   "fails": 7,
+   "fails": 8,
    "alerted": false,
    "last_error": "returned 0 items"
   }
@@ -75,6 +75,10 @@
   },
   {
    "t": "Ethical Hacking & Penetration Testing with AI",
+   "s": "real.discount"
+  },
+  {
+   "t": "AI-Powered SDLC: Vibe Coding to Agentic Engineering",
    "s": "real.discount"
   }
  ],
@@ -152,6 +156,11 @@
    "t": "Ethical Hacking & Penetration Testing with AI",
    "o": "expired",
    "at": "2026-12-02T19:40+00:00"
+  },
+  "ai-powered-sdlc-vibe-coding-to-agentic-engineering|DECFREE03": {
+   "t": "AI-Powered SDLC: Vibe Coding to Agentic Engineering",
+   "o": "sent",
+   "at": "2026-12-02T19:50+00:00"
   }
  }
 }

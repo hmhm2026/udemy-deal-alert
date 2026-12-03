@@ -1,10 +1,4 @@
 [
-"c2150-201-fundamentals-of-applying-ibm-6-practice-exams|NOV26-7446469",
-"c2150-202-ibm-security-access-manager-6-practice-exams|NOV26-7446471",
-"c2150-400-ibm-security-qradar-siem-6-practice-exams|NOV26-7446475",
-"c2150-537-ibm-tivoli-directory-server-6-practice-exams|NOV26-7446501",
-"c2150-575-ibm-tivoli-federated-identity-6-practice-exams|NOV26-7446507",
-"c2150-810-ibm-security-appscan-source-6-practice-exams|NOV26-7446509",
 "c2160-667-architectural-design-of-soa-6-practice-exams|NOV26-7446511",
 "c2160-669-soa-fundamentals-2008-6-practice-exams|NOV26-7446521",
 "c2180-175-ibm-websphere-lombardi-edition-6-practice-exams|NOV26-7446523",
@@ -7998,5 +7992,11 @@
 "tg:Coursevania/102898",
 "tg:Coursevania/102899",
 "tg:Coursevania/102900",
-"tg:Coursevania/102901"
+"tg:Coursevania/102901",
+"discudemy:advanced-python-automation-for-excel-and-accounting",
+"discudemy:complete-python-automation-bootcamp-automation-masterclass",
+"discudemy:master-full-stack-web-development-with-games-and-application",
+"udemyfreebies:advanced-python-automation-for-excel-and-accounting",
+"udemyfreebies:complete-python-automation-bootcamp-automation-masterclass",
+"udemyfreebies:master-full-stack-web-development-with-games-and-application"
 ]

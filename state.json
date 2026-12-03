@@ -88,6 +88,10 @@
   {
    "t": "ETL Testing & Data Warehouse Testing with Python and AI 2026",
    "s": "real.discount"
+  },
+  {
+   "t": "Complete Agentic SDLC Course : Build Software with AI Agents",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-11-30",
@@ -179,6 +183,16 @@
    "t": "ETL Testing & Data Warehouse Testing with Python and AI 2026",
    "o": "sent",
    "at": "2026-12-03T14:25+00:00"
+  },
+  "complete-agentic-sdlc-course-build-software-with-ai-agents|47B7C9C0C0D546FDE749": {
+   "t": "Complete Agentic SDLC Course : Build Software with AI Agents",
+   "o": "sent",
+   "at": "2026-12-03T17:25+00:00"
+  },
+  "tg:Coursevania/103075": {
+   "t": "Complete Agentic SDLC Course : Build Software with AI Agents",
+   "o": "expired",
+   "at": "2026-12-03T17:25+00:00"
   }
  }
 }

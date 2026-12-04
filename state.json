@@ -112,6 +112,10 @@
   {
    "t": "AI Browser Agents with Python & Playwright",
    "s": "real.discount"
+  },
+  {
+   "t": "Testing For Developers",
+   "s": "courson"
   }
  ],
  "last_summary": "2026-11-30",
@@ -238,6 +242,11 @@
    "t": "AI Browser Agents with Python & Playwright",
    "o": "sent",
    "at": "2026-12-04T04:50+00:00"
+  },
+  "testing-for-developers|NOVEMBERFREE2026": {
+   "t": "Testing For Developers",
+   "o": "sent",
+   "at": "2026-12-04T06:05+00:00"
   }
  }
 }

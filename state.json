@@ -96,6 +96,10 @@
   {
    "t": "Agentic AI Red Teaming: Hands-On Security Testing",
    "s": "real.discount"
+  },
+  {
+   "t": "Ethical Hacking & Penetration Testing with AI",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-11-30",
@@ -202,6 +206,11 @@
    "t": "Agentic AI Red Teaming: Hands-On Security Testing",
    "o": "sent",
    "at": "2026-12-04T04:25+00:00"
+  },
+  "ethical-hacking-penetration-testing-with-ai|DECFREE02": {
+   "t": "Ethical Hacking & Penetration Testing with AI",
+   "o": "sent",
+   "at": "2026-12-04T04:30+00:00"
   }
  }
 }

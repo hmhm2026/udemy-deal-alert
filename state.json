@@ -124,6 +124,14 @@
   {
    "t": "AI Project Management: AI for Scrum Master+ChatGPT+Jira",
    "s": "real.discount"
+  },
+  {
+   "t": "Playwright Javascript 550 Test Automation Interview Qa",
+   "s": "courson"
+  },
+  {
+   "t": "Playwright Python Pytest 550 Interview Questions",
+   "s": "courson"
   }
  ],
  "last_summary": "2026-11-30",
@@ -270,6 +278,16 @@
    "t": "AI Project Management: AI for Scrum Master+ChatGPT+Jira",
    "o": "expired",
    "at": "2026-12-04T11:45+00:00"
+  },
+  "playwright-javascript-550-test-automation-interview-qa|FDFE93768F662BF46DEF": {
+   "t": "Playwright Javascript 550 Test Automation Interview Qa",
+   "o": "sent",
+   "at": "2026-12-04T17:10+00:00"
+  },
+  "playwright-python-pytest-550-interview-questions|6B0529D72531E5C220C6": {
+   "t": "Playwright Python Pytest 550 Interview Questions",
+   "o": "sent",
+   "at": "2026-12-04T17:10+00:00"
   }
  }
 }

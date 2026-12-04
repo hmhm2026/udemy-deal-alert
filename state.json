@@ -100,6 +100,10 @@
   {
    "t": "Ethical Hacking & Penetration Testing with AI",
    "s": "real.discount"
+  },
+  {
+   "t": "Software Testing & QA Mastery: Practice Exams",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-11-30",
@@ -211,6 +215,11 @@
    "t": "Ethical Hacking & Penetration Testing with AI",
    "o": "sent",
    "at": "2026-12-04T04:30+00:00"
+  },
+  "software-testing-qa-mastery-practice-exams|F32786BCF39CE81A939A": {
+   "t": "Software Testing & QA Mastery: Practice Exams",
+   "o": "sent",
+   "at": "2026-12-04T04:35+00:00"
   }
  }
 }

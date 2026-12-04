@@ -156,6 +156,14 @@
   {
    "t": "Manual Software Testing Course 2026 Qa For Beginners",
    "s": "courson"
+  },
+  {
+   "t": "Introduction To Software Testing Concepts",
+   "s": "courson"
+  },
+  {
+   "t": "Istqb Foundation Level V40 Practice Exams 300 Questions",
+   "s": "courson"
   }
  ],
  "last_summary": "2026-11-30",
@@ -357,6 +365,16 @@
    "t": "Top 800+ QA Automation Interview Questions 2026",
    "o": "expired",
    "at": "2026-12-04T17:50+00:00"
+  },
+  "introduction-to-software-testing-concepts|2BEA5AA696C15923B63C": {
+   "t": "Introduction To Software Testing Concepts",
+   "o": "sent",
+   "at": "2026-12-04T18:20+00:00"
+  },
+  "istqb-foundation-level-v40-practice-exams-300-questions|38FC4F4BFC2AC10C4243": {
+   "t": "Istqb Foundation Level V40 Practice Exams 300 Questions",
+   "o": "sent",
+   "at": "2026-12-04T18:20+00:00"
   }
  }
 }

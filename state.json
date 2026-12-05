@@ -21,9 +21,9 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 1,
+   "fails": 0,
    "alerted": false,
-   "last_error": "HTTP 403 from idownloadcoupon.com"
+   "last_error": ""
   },
   "telegram": {
    "fails": 0,
@@ -175,6 +175,10 @@
   },
   {
    "t": "Software QA & Automated Testing: Practice Exams",
+   "s": "real.discount"
+  },
+  {
+   "t": "What every java developer must know about software testing",
    "s": "real.discount"
   }
  ],
@@ -402,6 +406,11 @@
    "t": "Software QA & Automated Testing: Practice Exams",
    "o": "sent",
    "at": "2026-12-05T04:10+00:00"
+  },
+  "what-a-java-software-developer-must-know-about-testing|AF39CCCAB76879609FA4": {
+   "t": "What every java developer must know about software testing",
+   "o": "sent",
+   "at": "2026-12-05T15:40+00:00"
   }
  }
 }

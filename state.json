@@ -21,7 +21,7 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 5,
+   "fails": 6,
    "alerted": false,
    "last_error": "HTTP 403 from idownloadcoupon.com"
   },

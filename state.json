@@ -164,6 +164,10 @@
   {
    "t": "Istqb Foundation Level V40 Practice Exams 300 Questions",
    "s": "courson"
+  },
+  {
+   "t": "Test Metrics Kpis Learnit",
+   "s": "courson"
   }
  ],
  "last_summary": "2026-11-30",
@@ -375,6 +379,11 @@
    "t": "Istqb Foundation Level V40 Practice Exams 300 Questions",
    "o": "sent",
    "at": "2026-12-04T18:20+00:00"
+  },
+  "test-metrics-kpis-learnit|NOVEMBERFREE2026": {
+   "t": "Test Metrics Kpis Learnit",
+   "o": "sent",
+   "at": "2026-12-05T00:05+00:00"
   }
  }
 }

@@ -180,6 +180,10 @@
   {
    "t": "What every java developer must know about software testing",
    "s": "real.discount"
+  },
+  {
+   "t": "Mastering ServiceNow Automated Test Framework(ATF) with ITSM",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-11-30",
@@ -411,6 +415,16 @@
    "t": "What every java developer must know about software testing",
    "o": "sent",
    "at": "2026-12-05T15:40+00:00"
+  },
+  "mastering-servicenow-automated-test-frameworkatf-with-itsm|DECFREE2": {
+   "t": "Mastering ServiceNow Automated Test Framework(ATF) with ITSM",
+   "o": "sent",
+   "at": "2026-12-05T19:40+00:00"
+  },
+  "tg:Coursevania/104199": {
+   "t": "Mastering ServiceNow Automated Test Framework(ATF) with ITSM",
+   "o": "expired",
+   "at": "2026-12-05T19:40+00:00"
   }
  }
 }

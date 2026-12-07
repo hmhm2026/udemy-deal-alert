@@ -36,7 +36,12 @@
    "last_error": ""
   }
  },
- "sent": [],
+ "sent": [
+  {
+   "t": "El SDLC nativo de IA con Claude Code: del plan a producción",
+   "s": "real.discount"
+  }
+ ],
  "last_summary": "2026-12-07",
  "kw_add": [],
  "kw_remove": [],
@@ -46,5 +51,11 @@
  "await_until": "",
  "min_rating": null,
  "min_students": null,
- "stats_refs": {}
+ "stats_refs": {
+  "el-sdlc-nativo-de-ia-con-claude-code-del-plan-a-produccion|2FE2883C709F0B4B351A": {
+   "t": "El SDLC nativo de IA con Claude Code: del plan a producción",
+   "o": "sent",
+   "at": "2026-12-07T09:05+00:00"
+  }
+ }
 }

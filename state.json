@@ -44,6 +44,10 @@
   {
    "t": "Claude Code: The Practical Guide for QA Automation",
    "s": "real.discount"
+  },
+  {
+   "t": "QA Automation Testing: Selenium, Cypress & API Exams",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-07",
@@ -65,6 +69,11 @@
    "t": "Claude Code: The Practical Guide for QA Automation",
    "o": "sent",
    "at": "2026-12-07T12:20+00:00"
+  },
+  "qa-automation-testing-selenium-cypress-api-exams|AD5218EA7960044E9B6A": {
+   "t": "QA Automation Testing: Selenium, Cypress & API Exams",
+   "o": "sent",
+   "at": "2026-12-07T16:20+00:00"
   }
  }
 }

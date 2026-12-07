@@ -40,6 +40,10 @@
   {
    "t": "El SDLC nativo de IA con Claude Code: del plan a producción",
    "s": "real.discount"
+  },
+  {
+   "t": "Claude Code: The Practical Guide for QA Automation",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-07",
@@ -56,6 +60,11 @@
    "t": "El SDLC nativo de IA con Claude Code: del plan a producción",
    "o": "sent",
    "at": "2026-12-07T09:05+00:00"
+  },
+  "claude-code-for-qa-automation-testing|F5A4E99D148CD56AFC94": {
+   "t": "Claude Code: The Practical Guide for QA Automation",
+   "o": "sent",
+   "at": "2026-12-07T12:20+00:00"
   }
  }
 }

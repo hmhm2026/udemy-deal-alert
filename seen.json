@@ -1,11 +1,4 @@
 [
-"cisco-enna-300-445-1500-certified-exam-questions|7FC3FE6BA2F87775BD8A",
-"claude-certified-architect-1500-certified-exam-questions|391EA40417E26B7F50D2",
-"comptia-a-core-1-2-220-1201-220-1202-1500-questions|D3CF74AC333B42C29CA2",
-"comptia-cysa-cs0-004-1500-certified-exam-questions|311A042D382868F8330C",
-"comptia-network-n10-009-1500-certified-exam-questions|2B029F2C4ADAEC7F24BC",
-"comptia-security-sy0-701-1500-certified-exam-questions|209052E73EC5EF6ACD09",
-"comptia-securityx-cas-005-1500-certified-exam-questions|5CF3F56526D912ABFD1D",
 "dentist_clinic|FREE2027",
 "google-associate-cloud-engineer-1500-exam-questions|41CEA9F088E9C891A893",
 "google-cloud-devops-engineer-pro-1500-exam-questions|34A29F6B0799C8013F50",
@@ -7998,5 +7991,12 @@
 "tg:Coursevania/104505",
 "tg:Coursevania/104506",
 "tg:Coursevania/104507",
-"tg:Coursevania/104508"
+"tg:Coursevania/104508",
+"discudemy:management-consulting-business-strategy",
+"discudemy:management-consulting-case-business-analysis",
+"discudemy:management-consulting-presentation-mckinsey",
+"udemyfreebies:management-consulting-business-strategy",
+"udemyfreebies:management-consulting-case-business-analysis",
+"udemyfreebies:management-consulting-presentation-mckinsey",
+"udemyfreebies:management-consulting-problem-solving"
 ]

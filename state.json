@@ -188,6 +188,10 @@
   {
    "t": "Creación de WebService y consumo con POSTMAN (PHP y MySQL)",
    "s": "real.discount"
+  },
+  {
+   "t": "Agentic AI Red Teaming: Hands-On Security Testing",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-11-30",
@@ -434,6 +438,11 @@
    "t": "Creación de WebService y consumo con POSTMAN (PHP y MySQL)",
    "o": "sent",
    "at": "2026-12-07T01:10+00:00"
+  },
+  "agentic-ai-red-teaming-hands-on-security-testing|DECFREE01": {
+   "t": "Agentic AI Red Teaming: Hands-On Security Testing",
+   "o": "sent",
+   "at": "2026-12-07T01:35+00:00"
   }
  }
 }

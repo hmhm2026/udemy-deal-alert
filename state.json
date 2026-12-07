@@ -184,6 +184,10 @@
   {
    "t": "Mastering ServiceNow Automated Test Framework(ATF) with ITSM",
    "s": "real.discount"
+  },
+  {
+   "t": "Creación de WebService y consumo con POSTMAN (PHP y MySQL)",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-11-30",
@@ -425,6 +429,11 @@
    "t": "Mastering ServiceNow Automated Test Framework(ATF) with ITSM",
    "o": "expired",
    "at": "2026-12-05T19:40+00:00"
+  },
+  "creacion-de-webservice-y-consumo-con-postman-php-y-mysql|24FBD9DD19B2BCC32867": {
+   "t": "Creación de WebService y consumo con POSTMAN (PHP y MySQL)",
+   "o": "sent",
+   "at": "2026-12-07T01:10+00:00"
   }
  }
 }

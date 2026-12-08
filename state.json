@@ -48,6 +48,10 @@
   {
    "t": "QA Automation Testing: Selenium, Cypress & API Exams",
    "s": "real.discount"
+  },
+  {
+   "t": "AI Chatbot Testing for QA : Build a Complete Test Strategy",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-07",
@@ -74,6 +78,11 @@
    "t": "QA Automation Testing: Selenium, Cypress & API Exams",
    "o": "sent",
    "at": "2026-12-07T16:20+00:00"
+  },
+  "your-1st-ai-chatbot-test-strategy-a-qa-engineers-playbook|100FREE": {
+   "t": "AI Chatbot Testing for QA : Build a Complete Test Strategy",
+   "o": "sent",
+   "at": "2026-12-08T15:50+00:00"
   }
  }
 }

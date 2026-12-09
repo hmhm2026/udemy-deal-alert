@@ -1,7 +1,7 @@
 {
  "health": {
   "realdiscount": {
-   "fails": 1,
+   "fails": 2,
    "alerted": false,
    "last_error": "The read operation timed out"
   },
@@ -31,7 +31,7 @@
    "last_error": ""
   },
   "comidoc": {
-   "fails": 135,
+   "fails": 136,
    "alerted": true,
    "last_error": "returned 0 items"
   }

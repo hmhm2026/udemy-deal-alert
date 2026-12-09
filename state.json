@@ -52,6 +52,10 @@
   {
    "t": "AI Chatbot Testing for QA : Build a Complete Test Strategy",
    "s": "real.discount"
+  },
+  {
+   "t": "AI Browser Agents with Python & Playwright",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-07",
@@ -83,6 +87,11 @@
    "t": "AI Chatbot Testing for QA : Build a Complete Test Strategy",
    "o": "sent",
    "at": "2026-12-08T15:50+00:00"
+  },
+  "ai-browser-agents-with-python-playwright|DECFREE03": {
+   "t": "AI Browser Agents with Python & Playwright",
+   "o": "sent",
+   "at": "2026-12-09T02:00+00:00"
   }
  }
 }

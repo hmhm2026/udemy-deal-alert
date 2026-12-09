@@ -21,9 +21,9 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 0,
+   "fails": 1,
    "alerted": false,
-   "last_error": ""
+   "last_error": "HTTP 500 from idownloadcoupon.com"
   },
   "telegram": {
    "fails": 0,
@@ -71,6 +71,10 @@
   },
   {
    "t": "[Nuevo] ISTQB® Certified Tester Advanced Level - Test",
+   "s": "real.discount"
+  },
+  {
+   "t": "[Nuevo] ISTQB® Certified Tester Foundation Level (CTFL)",
    "s": "real.discount"
   }
  ],
@@ -133,6 +137,11 @@
    "t": "[Nuevo] ISTQB® Certified Tester Advanced Level - Test",
    "o": "sent",
    "at": "2026-12-09T08:35+00:00"
+  },
+  "nuevo-istqb-certified-tester-foundation-level-ctfl|YEAR-FREE": {
+   "t": "[Nuevo] ISTQB® Certified Tester Foundation Level (CTFL)",
+   "o": "sent",
+   "at": "2026-12-09T08:40+00:00"
   }
  }
 }

@@ -56,6 +56,10 @@
   {
    "t": "AI Browser Agents with Python & Playwright",
    "s": "real.discount"
+  },
+  {
+   "t": "[Nuevo] ISTQB® Certified Tester - AI Testing (CT-AI)",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-07",
@@ -92,6 +96,11 @@
    "t": "AI Browser Agents with Python & Playwright",
    "o": "sent",
    "at": "2026-12-09T02:00+00:00"
+  },
+  "nuevo-istqb-certified-tester-ai-testing-ct-ai|YEAR-FREE": {
+   "t": "[Nuevo] ISTQB® Certified Tester - AI Testing (CT-AI)",
+   "o": "sent",
+   "at": "2026-12-09T08:10+00:00"
   }
  }
 }

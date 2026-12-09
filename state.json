@@ -68,6 +68,10 @@
   {
    "t": "[Nuevo] ISTQB® Certified Tester Advanced Level - Technical",
    "s": "real.discount"
+  },
+  {
+   "t": "[Nuevo] ISTQB® Certified Tester Advanced Level - Test",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-07",
@@ -124,6 +128,11 @@
    "t": "[Nuevo] ISTQB® Certified Tester Advanced Level - Technical",
    "o": "sent",
    "at": "2026-12-09T08:30+00:00"
+  },
+  "nuevo-istqb-certified-tester-advanced-level-test|YEAR-FREE": {
+   "t": "[Nuevo] ISTQB® Certified Tester Advanced Level - Test",
+   "o": "sent",
+   "at": "2026-12-09T08:35+00:00"
   }
  }
 }

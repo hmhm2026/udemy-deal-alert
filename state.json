@@ -31,7 +31,7 @@
    "last_error": ""
   },
   "comidoc": {
-   "fails": 316,
+   "fails": 317,
    "alerted": true,
    "last_error": "returned 0 items"
   }
@@ -88,6 +88,10 @@
   {
    "t": "Testing For Developers",
    "s": "courson"
+  },
+  {
+   "t": "[NEW] ISTQB CT-AI (AI Testing) - Exam Preparation 2026",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-07",
@@ -174,6 +178,11 @@
    "t": "Testing For Developers",
    "o": "sent",
    "at": "2026-12-10T09:10+00:00"
+  },
+  "istqb-ct-ai-ai-testing-exam-preparation|YEAR-FREE": {
+   "t": "[NEW] ISTQB CT-AI (AI Testing) - Exam Preparation 2026",
+   "o": "sent",
+   "at": "2026-12-10T14:45+00:00"
   }
  }
 }

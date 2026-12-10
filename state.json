@@ -31,7 +31,7 @@
    "last_error": ""
   },
   "comidoc": {
-   "fails": 320,
+   "fails": 321,
    "alerted": true,
    "last_error": "returned 0 items"
   }
@@ -103,6 +103,10 @@
   },
   {
    "t": "ISTQB Advanced Test Manager (CTAL-TM)- Exam Preparation 2026",
+   "s": "real.discount"
+  },
+  {
+   "t": "ISTQB Foundation Level Certification - Exam Preparation 2026",
    "s": "real.discount"
   }
  ],
@@ -210,6 +214,11 @@
    "t": "ISTQB Advanced Test Manager (CTAL-TM)- Exam Preparation 2026",
    "o": "sent",
    "at": "2026-12-10T15:00+00:00"
+  },
+  "istqb-foundation-level-certification-exam-preparation|YEAR-FREE": {
+   "t": "ISTQB Foundation Level Certification - Exam Preparation 2026",
+   "o": "sent",
+   "at": "2026-12-10T15:05+00:00"
   }
  }
 }

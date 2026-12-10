@@ -21,9 +21,9 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 0,
+   "fails": 1,
    "alerted": false,
-   "last_error": ""
+   "last_error": "HTTP 500 from idownloadcoupon.com"
   },
   "telegram": {
    "fails": 0,
@@ -31,7 +31,7 @@
    "last_error": ""
   },
   "comidoc": {
-   "fails": 249,
+   "fails": 250,
    "alerted": true,
    "last_error": "returned 0 items"
   }
@@ -83,6 +83,10 @@
   },
   {
    "t": "Certificacion Ejpt V2 Con Practica Para Examen",
+   "s": "courson"
+  },
+  {
+   "t": "Testing For Developers",
    "s": "courson"
   }
  ],
@@ -165,6 +169,11 @@
    "t": "Certificacion Ejpt V2 Con Practica Para Examen",
    "o": "sent",
    "at": "2026-12-10T04:35+00:00"
+  },
+  "testing-for-developers|NOVEMBERFREE2026": {
+   "t": "Testing For Developers",
+   "o": "sent",
+   "at": "2026-12-10T09:10+00:00"
   }
  }
 }

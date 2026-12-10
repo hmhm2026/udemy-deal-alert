@@ -31,7 +31,7 @@
    "last_error": ""
   },
   "comidoc": {
-   "fails": 318,
+   "fails": 319,
    "alerted": true,
    "last_error": "returned 0 items"
   }
@@ -95,6 +95,10 @@
   },
   {
    "t": "ISTQB CT-MAT: Mobile Application Test- Exam Preparation 2026",
+   "s": "real.discount"
+  },
+  {
+   "t": "ISTQB CTAL Test Analyst (CTAL-TA) - Exam Preparation 2026",
    "s": "real.discount"
   }
  ],
@@ -192,6 +196,11 @@
    "t": "ISTQB CT-MAT: Mobile Application Test- Exam Preparation 2026",
    "o": "sent",
    "at": "2026-12-10T14:50+00:00"
+  },
+  "istqb-ctal-test-analyst-ctal-ta-exam-preparation|YEAR-FREE": {
+   "t": "ISTQB CTAL Test Analyst (CTAL-TA) - Exam Preparation 2026",
+   "o": "sent",
+   "at": "2026-12-10T14:55+00:00"
   }
  }
 }

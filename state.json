@@ -31,7 +31,7 @@
    "last_error": ""
   },
   "comidoc": {
-   "fails": 317,
+   "fails": 318,
    "alerted": true,
    "last_error": "returned 0 items"
   }
@@ -91,6 +91,10 @@
   },
   {
    "t": "[NEW] ISTQB CT-AI (AI Testing) - Exam Preparation 2026",
+   "s": "real.discount"
+  },
+  {
+   "t": "ISTQB CT-MAT: Mobile Application Test- Exam Preparation 2026",
    "s": "real.discount"
   }
  ],
@@ -183,6 +187,11 @@
    "t": "[NEW] ISTQB CT-AI (AI Testing) - Exam Preparation 2026",
    "o": "sent",
    "at": "2026-12-10T14:45+00:00"
+  },
+  "istqb-ct-mat-mobile-application-test-exam-preparation|YEAR-FREE": {
+   "t": "ISTQB CT-MAT: Mobile Application Test- Exam Preparation 2026",
+   "o": "sent",
+   "at": "2026-12-10T14:50+00:00"
   }
  }
 }

@@ -31,7 +31,7 @@
    "last_error": ""
   },
   "comidoc": {
-   "fails": 193,
+   "fails": 194,
    "alerted": true,
    "last_error": "returned 0 items"
   }
@@ -80,6 +80,10 @@
   {
    "t": "[Nuevo] ISTQB® Certified Tester Foundation Level - Agile",
    "s": "real.discount"
+  },
+  {
+   "t": "Certificacion Ejpt V2 Con Practica Para Examen",
+   "s": "courson"
   }
  ],
  "last_summary": "2026-12-07",
@@ -156,6 +160,11 @@
    "t": "\\[Nuevo\\] ISTQB  ®   Certified Tester Foundation Level - Agile",
    "o": "expired",
    "at": "2026-12-09T08:50+00:00"
+  },
+  "certificacion-ejpt-v2-con-practica-para-examen|096D33414DA7FCC84832": {
+   "t": "Certificacion Ejpt V2 Con Practica Para Examen",
+   "o": "sent",
+   "at": "2026-12-10T04:35+00:00"
   }
  }
 }

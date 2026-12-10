@@ -31,7 +31,7 @@
    "last_error": ""
   },
   "comidoc": {
-   "fails": 321,
+   "fails": 322,
    "alerted": true,
    "last_error": "returned 0 items"
   }
@@ -107,6 +107,10 @@
   },
   {
    "t": "ISTQB Foundation Level Certification - Exam Preparation 2026",
+   "s": "real.discount"
+  },
+  {
+   "t": "[NEW] ISTQB Agile Tester (CTFL-AT)  - Exam Preparation 2026",
    "s": "real.discount"
   }
  ],
@@ -219,6 +223,11 @@
    "t": "ISTQB Foundation Level Certification - Exam Preparation 2026",
    "o": "sent",
    "at": "2026-12-10T15:05+00:00"
+  },
+  "istqb-agile-tester-ctfl-at-exam-preparation|YEAR-FREE": {
+   "t": "[NEW] ISTQB Agile Tester (CTFL-AT)  - Exam Preparation 2026",
+   "o": "sent",
+   "at": "2026-12-10T15:10+00:00"
   }
  }
 }

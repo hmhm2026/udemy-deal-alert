@@ -116,6 +116,10 @@
   {
    "t": "Mastering ServiceNow Automated Test Framework(ATF) with ITSM",
    "s": "real.discount"
+  },
+  {
+   "t": "Web Scraping con Python desde Cero: Scraping y Selenium",
+   "s": "telegram:Coursevania"
   }
  ],
  "last_summary": "2026-12-07",
@@ -237,6 +241,11 @@
    "t": "Mastering ServiceNow Automated Test Framework(ATF) with ITSM",
    "o": "sent",
    "at": "2026-12-11T23:05+00:00"
+  },
+  "tg:Coursevania/106407": {
+   "t": "Web Scraping con Python desde Cero: Scraping y Selenium",
+   "o": "sent",
+   "at": "2026-12-11T23:15+00:00"
   }
  }
 }

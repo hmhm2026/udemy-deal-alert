@@ -112,6 +112,10 @@
   {
    "t": "[NEW] ISTQB Agile Tester (CTFL-AT)  - Exam Preparation 2026",
    "s": "real.discount"
+  },
+  {
+   "t": "Mastering ServiceNow Automated Test Framework(ATF) with ITSM",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-07",
@@ -228,6 +232,11 @@
    "t": "[NEW] ISTQB Agile Tester (CTFL-AT)  - Exam Preparation 2026",
    "o": "sent",
    "at": "2026-12-10T15:10+00:00"
+  },
+  "mastering-servicenow-automated-test-frameworkatf-with-itsm|DECFREE1": {
+   "t": "Mastering ServiceNow Automated Test Framework(ATF) with ITSM",
+   "o": "sent",
+   "at": "2026-12-11T23:05+00:00"
   }
  }
 }

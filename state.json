@@ -120,6 +120,10 @@
   {
    "t": "Web Scraping con Python desde Cero: Scraping y Selenium",
    "s": "telegram:Coursevania"
+  },
+  {
+   "t": "AI Business Analyst: Job-Ready with Power BI, SQL, Jira 2027",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-07",
@@ -246,6 +250,11 @@
    "t": "Web Scraping con Python desde Cero: Scraping y Selenium",
    "o": "sent",
    "at": "2026-12-11T23:15+00:00"
+  },
+  "ai-business-analyst-job-ready-power-bi-sql-jira-excel-python-no-code|FREEBA2027": {
+   "t": "AI Business Analyst: Job-Ready with Power BI, SQL, Jira 2027",
+   "o": "sent",
+   "at": "2026-12-12T21:35+00:00"
   }
  }
 }

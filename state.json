@@ -6,9 +6,9 @@
    "last_error": ""
   },
   "courson": {
-   "fails": 1,
+   "fails": 0,
    "alerted": false,
-   "last_error": "The read operation timed out"
+   "last_error": ""
   },
   "discudemy": {
    "fails": 0,

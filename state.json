@@ -124,6 +124,10 @@
   {
    "t": "AI Business Analyst: Job-Ready with Power BI, SQL, Jira 2027",
    "s": "real.discount"
+  },
+  {
+   "t": "Software Testing & Web Automation with Microsoft Playwright",
+   "s": "telegram:Coursevania"
   }
  ],
  "last_summary": "2026-12-07",
@@ -255,6 +259,11 @@
    "t": "AI Business Analyst: Job-Ready with Power BI, SQL, Jira 2027",
    "o": "sent",
    "at": "2026-12-12T21:35+00:00"
+  },
+  "tg:Coursevania/106740": {
+   "t": "Software Testing & Web Automation with Microsoft Playwright",
+   "o": "sent",
+   "at": "2026-12-13T00:38+00:00"
   }
  }
 }

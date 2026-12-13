@@ -21,9 +21,9 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 0,
+   "fails": 1,
    "alerted": false,
-   "last_error": ""
+   "last_error": "HTTP 403 from idownloadcoupon.com"
   },
   "telegram": {
    "fails": 0,
@@ -131,6 +131,10 @@
   },
   {
    "t": "AI Browser Agents with Python & Playwright",
+   "s": "real.discount"
+  },
+  {
+   "t": "QA Automation & SDET: Master Technical Interviews",
    "s": "real.discount"
   }
  ],
@@ -273,6 +277,11 @@
    "t": "AI Browser Agents with Python & Playwright",
    "o": "sent",
    "at": "2026-12-13T04:30+00:00"
+  },
+  "qa-automation-sdet-master-technical-interviews|D4111A095F4BE1D12EE3": {
+   "t": "QA Automation & SDET: Master Technical Interviews",
+   "o": "sent",
+   "at": "2026-12-13T08:30+00:00"
   }
  }
 }

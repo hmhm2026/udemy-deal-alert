@@ -31,7 +31,7 @@
    "last_error": ""
   },
   "comidoc": {
-   "fails": 3,
+   "fails": 4,
    "alerted": false,
    "last_error": "returned 0 items"
   }
@@ -48,6 +48,10 @@
   {
    "t": "Cyber Penetration Testing & Ethical Hacking 2026",
    "s": "telegram:Coursevania"
+  },
+  {
+   "t": "Web Application Penetration Testing for Beginners 2026",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-14",
@@ -74,6 +78,11 @@
    "t": "Cyber Penetration Testing & Ethical Hacking 2026",
    "o": "sent",
    "at": "2026-12-15T12:35+00:00"
+  },
+  "web-application-penetration-testing-for-beginners|44159F3E0659F507A83F": {
+   "t": "Web Application Penetration Testing for Beginners 2026",
+   "o": "sent",
+   "at": "2026-12-15T13:15+00:00"
   }
  }
 }

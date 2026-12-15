@@ -1,9 +1,9 @@
 {
  "health": {
   "realdiscount": {
-   "fails": 1,
+   "fails": 0,
    "alerted": false,
-   "last_error": "<urlopen error timed out>"
+   "last_error": ""
   },
   "courson": {
    "fails": 0,
@@ -36,7 +36,12 @@
    "last_error": ""
   }
  },
- "sent": [],
+ "sent": [
+  {
+   "t": "The Real Power of Penetration Testing Unveiled",
+   "s": "real.discount"
+  }
+ ],
  "last_summary": "2026-12-14",
  "kw_add": [],
  "kw_remove": [],
@@ -46,5 +51,11 @@
  "await_until": "",
  "min_rating": null,
  "min_students": null,
- "stats_refs": {}
+ "stats_refs": {
+  "the-real-power-of-penetration-testing-unveiled|STARFREE_COURSES": {
+   "t": "The Real Power of Penetration Testing Unveiled",
+   "o": "sent",
+   "at": "2026-12-15T12:15+00:00"
+  }
+ }
 }

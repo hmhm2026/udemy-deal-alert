@@ -56,6 +56,10 @@
   {
    "t": "The Real Power Of Penetration Testing Unveiled",
    "s": "courson"
+  },
+  {
+   "t": "Master SAST, DAST, Penetration Testing, and Security Debugging for Modern Web Ap",
+   "s": "courson"
   }
  ],
  "last_summary": "2026-12-14",
@@ -92,6 +96,11 @@
    "t": "The Real Power Of Penetration Testing Unveiled",
    "o": "sent",
    "at": "2026-12-16T07:45+00:00"
+  },
+  "mastering-application-security-testing-and-debugging|FREE_COURSES": {
+   "t": "Master SAST, DAST, Penetration Testing, and Security Debugging for Modern Web Ap",
+   "o": "sent",
+   "at": "2026-12-16T07:50+00:00"
   }
  }
 }

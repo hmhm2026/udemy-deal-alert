@@ -108,6 +108,14 @@
   {
    "t": "ISTQB CT-AI Certification: AI Testing Complete Prep 2026",
    "s": "telegram:Coursevania"
+  },
+  {
+   "t": "ISTQB  Exams for Certified Tester Foundation Level (CTFL)",
+   "s": "real.discount"
+  },
+  {
+   "t": "ISTQB  Exams for Certified Tester Foundation Level (CTFL)",
+   "s": "telegram:Coursevania"
   }
  ],
  "last_summary": "2026-12-14",
@@ -209,6 +217,16 @@
    "t": "ISTQB CT-AI Certification: AI Testing Complete Prep 2026",
    "o": "sent",
    "at": "2026-12-17T10:20+00:00"
+  },
+  "istqb-exams-for-certified-tester-foundation-level-ctfl|7E0F323FDD5BA97455BE": {
+   "t": "ISTQB  Exams for Certified Tester Foundation Level (CTFL)",
+   "o": "sent",
+   "at": "2026-12-17T10:45+00:00"
+  },
+  "tg:Coursevania/108613": {
+   "t": "ISTQB  Exams for Certified Tester Foundation Level (CTFL)",
+   "o": "sent",
+   "at": "2026-12-17T10:45+00:00"
   }
  }
 }

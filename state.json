@@ -31,9 +31,9 @@
    "last_error": ""
   },
   "comidoc": {
-   "fails": 0,
+   "fails": 1,
    "alerted": false,
-   "last_error": ""
+   "last_error": "returned 0 items"
   }
  },
  "sent": [
@@ -116,6 +116,10 @@
   {
    "t": "ISTQB  Exams for Certified Tester Foundation Level (CTFL)",
    "s": "telegram:Coursevania"
+  },
+  {
+   "t": "CompTIA Penetration Testing+ (PenTest+) Certification",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-14",
@@ -227,6 +231,11 @@
    "t": "ISTQB  Exams for Certified Tester Foundation Level (CTFL)",
    "o": "sent",
    "at": "2026-12-17T10:45+00:00"
+  },
+  "comptia-penetration-testing-pentest-certification|2CA4CA43509BD5AE0BD1": {
+   "t": "CompTIA Penetration Testing+ (PenTest+) Certification",
+   "o": "sent",
+   "at": "2026-12-17T11:05+00:00"
   }
  }
 }

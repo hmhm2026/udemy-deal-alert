@@ -120,6 +120,10 @@
   {
    "t": "CompTIA Penetration Testing+ (PenTest+) Certification",
    "s": "real.discount"
+  },
+  {
+   "t": "Build Browser Automation Bots with Python and Playwright",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-14",
@@ -236,6 +240,11 @@
    "t": "CompTIA Penetration Testing+ (PenTest+) Certification",
    "o": "sent",
    "at": "2026-12-17T11:05+00:00"
+  },
+  "build-browser-automation-bots-with-python-and-playwright|DECFREE01": {
+   "t": "Build Browser Automation Bots with Python and Playwright",
+   "o": "sent",
+   "at": "2026-12-17T19:45+00:00"
   }
  }
 }

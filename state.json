@@ -124,6 +124,10 @@
   {
    "t": "Build Browser Automation Bots with Python and Playwright",
    "s": "real.discount"
+  },
+  {
+   "t": "Agile Project Management Certification Prep+Agile Scrum+Jira",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-14",
@@ -245,6 +249,11 @@
    "t": "Build Browser Automation Bots with Python and Playwright",
    "o": "sent",
    "at": "2026-12-17T19:45+00:00"
+  },
+  "agile-project-management-certification|181226_FREE": {
+   "t": "Agile Project Management Certification Prep+Agile Scrum+Jira",
+   "o": "sent",
+   "at": "2026-12-17T23:00+00:00"
   }
  }
 }

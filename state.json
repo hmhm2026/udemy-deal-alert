@@ -96,6 +96,18 @@
   {
    "t": "ISTQB CT-AI Certification: AI Testing Complete Prep 2026",
    "s": "real.discount"
+  },
+  {
+   "t": "Robot Framework RCPTT Certification: Practice Exam Prep",
+   "s": "telegram:Coursevania"
+  },
+  {
+   "t": "TestNG Advanced: Practice Tests & Certification Prep",
+   "s": "telegram:Coursevania"
+  },
+  {
+   "t": "ISTQB CT-AI Certification: AI Testing Complete Prep 2026",
+   "s": "telegram:Coursevania"
   }
  ],
  "last_summary": "2026-12-14",
@@ -182,6 +194,21 @@
    "t": "ISTQB CT-AI Certification: AI Testing Complete Prep 2026",
    "o": "sent",
    "at": "2026-12-17T10:15+00:00"
+  },
+  "tg:Coursevania/108580": {
+   "t": "Robot Framework RCPTT Certification: Practice Exam Prep",
+   "o": "sent",
+   "at": "2026-12-17T10:20+00:00"
+  },
+  "tg:Coursevania/108582": {
+   "t": "TestNG Advanced: Practice Tests & Certification Prep",
+   "o": "sent",
+   "at": "2026-12-17T10:20+00:00"
+  },
+  "tg:Coursevania/108585": {
+   "t": "ISTQB CT-AI Certification: AI Testing Complete Prep 2026",
+   "o": "sent",
+   "at": "2026-12-17T10:20+00:00"
   }
  }
 }

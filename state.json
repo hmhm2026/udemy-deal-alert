@@ -60,6 +60,42 @@
   {
    "t": "Master SAST, DAST, Penetration Testing, and Security Debugging for Modern Web Ap",
    "s": "courson"
+  },
+  {
+   "t": "k6 Performance Testing Certification Practice Tests",
+   "s": "real.discount"
+  },
+  {
+   "t": "Katalon Certified Professional Practice Tests",
+   "s": "real.discount"
+  },
+  {
+   "t": "LoadRunner Performance Testing Cert Practice Tests",
+   "s": "real.discount"
+  },
+  {
+   "t": "Postman API Student Expert Certification Practice Tests",
+   "s": "real.discount"
+  },
+  {
+   "t": "Postman API Test Automation Cert Practice Tests",
+   "s": "real.discount"
+  },
+  {
+   "t": "Robot Framework RCPTT Certification: Practice Exam Prep",
+   "s": "real.discount"
+  },
+  {
+   "t": "Selenium WebDriver Certified Professional Practice Tests",
+   "s": "real.discount"
+  },
+  {
+   "t": "TestNG Advanced: Practice Tests & Certification Prep",
+   "s": "real.discount"
+  },
+  {
+   "t": "ISTQB CT-AI Certification: AI Testing Complete Prep 2026",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-14",
@@ -101,6 +137,51 @@
    "t": "Master SAST, DAST, Penetration Testing, and Security Debugging for Modern Web Ap",
    "o": "sent",
    "at": "2026-12-16T07:50+00:00"
+  },
+  "k6-performance-testing-certification-practice-tests|89200BB7623C5D1BB5D4": {
+   "t": "k6 Performance Testing Certification Practice Tests",
+   "o": "sent",
+   "at": "2026-12-17T10:15+00:00"
+  },
+  "katalon-certified-professional-practice-tests|0867EDA3925225D8F123": {
+   "t": "Katalon Certified Professional Practice Tests",
+   "o": "sent",
+   "at": "2026-12-17T10:15+00:00"
+  },
+  "loadrunner-performance-testing-cert-practice-tests|C683F449046D0A252DF3": {
+   "t": "LoadRunner Performance Testing Cert Practice Tests",
+   "o": "sent",
+   "at": "2026-12-17T10:15+00:00"
+  },
+  "postman-api-student-expert-certification-practice-tests|D438311E73981FB740C3": {
+   "t": "Postman API Student Expert Certification Practice Tests",
+   "o": "sent",
+   "at": "2026-12-17T10:15+00:00"
+  },
+  "postman-api-test-automation-cert-practice-tests|920850474A4115C00095": {
+   "t": "Postman API Test Automation Cert Practice Tests",
+   "o": "sent",
+   "at": "2026-12-17T10:15+00:00"
+  },
+  "robot-framework-rcptt-certification-practice-exam-prep|774595E345F466EE550D": {
+   "t": "Robot Framework RCPTT Certification: Practice Exam Prep",
+   "o": "sent",
+   "at": "2026-12-17T10:15+00:00"
+  },
+  "selenium-webdriver-certified-professional-practice-tests|4CCE65A25C112FF142D2": {
+   "t": "Selenium WebDriver Certified Professional Practice Tests",
+   "o": "sent",
+   "at": "2026-12-17T10:15+00:00"
+  },
+  "testng-advanced-practice-tests-certification-prep|F98E769191480624D861": {
+   "t": "TestNG Advanced: Practice Tests & Certification Prep",
+   "o": "sent",
+   "at": "2026-12-17T10:15+00:00"
+  },
+  "istqb-ct-ai-certification-ai-testing-complete-prep-2026|B46887D1E37C2AE08473": {
+   "t": "ISTQB CT-AI Certification: AI Testing Complete Prep 2026",
+   "o": "sent",
+   "at": "2026-12-17T10:15+00:00"
   }
  }
 }

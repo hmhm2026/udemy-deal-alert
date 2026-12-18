@@ -1,9 +1,9 @@
 {
  "health": {
   "realdiscount": {
-   "fails": 1,
+   "fails": 2,
    "alerted": false,
-   "last_error": "<urlopen error timed out>"
+   "last_error": "The read operation timed out"
   },
   "courson": {
    "fails": 0,

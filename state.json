@@ -1,9 +1,9 @@
 {
  "health": {
   "realdiscount": {
-   "fails": 1,
+   "fails": 0,
    "alerted": false,
-   "last_error": "<urlopen error timed out>"
+   "last_error": ""
   },
   "courson": {
    "fails": 0,
@@ -21,9 +21,9 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 1,
+   "fails": 0,
    "alerted": false,
-   "last_error": "HTTP 403 from idownloadcoupon.com"
+   "last_error": ""
   },
   "telegram": {
    "fails": 0,
@@ -127,6 +127,10 @@
   },
   {
    "t": "Agile Project Management Certification Prep+Agile Scrum+Jira",
+   "s": "real.discount"
+  },
+  {
+   "t": "Mastering ServiceNow Automated Test Framework(ATF) with ITSM",
    "s": "real.discount"
   }
  ],
@@ -254,6 +258,11 @@
    "t": "Agile Project Management Certification Prep+Agile Scrum+Jira",
    "o": "sent",
    "at": "2026-12-17T23:00+00:00"
+  },
+  "mastering-servicenow-automated-test-frameworkatf-with-itsm|DECFREE3": {
+   "t": "Mastering ServiceNow Automated Test Framework(ATF) with ITSM",
+   "o": "sent",
+   "at": "2026-12-19T16:05+00:00"
   }
  }
 }

@@ -21,9 +21,9 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 0,
+   "fails": 1,
    "alerted": false,
-   "last_error": ""
+   "last_error": "HTTP 403 from idownloadcoupon.com"
   },
   "telegram": {
    "fails": 0,
@@ -135,6 +135,10 @@
   },
   {
    "t": "Software Testing & QA Mastery: Practice Exams",
+   "s": "real.discount"
+  },
+  {
+   "t": "AI Chatbot Testing for QA : Build a Complete Test Strategy",
    "s": "real.discount"
   }
  ],
@@ -272,6 +276,11 @@
    "t": "Software Testing & QA Mastery: Practice Exams",
    "o": "sent",
    "at": "2026-12-20T16:10+00:00"
+  },
+  "your-1st-ai-chatbot-test-strategy-a-qa-engineers-playbook|GRABFREE": {
+   "t": "AI Chatbot Testing for QA : Build a Complete Test Strategy",
+   "o": "sent",
+   "at": "2026-12-20T18:45+00:00"
   }
  }
 }

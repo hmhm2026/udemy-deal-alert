@@ -132,6 +132,10 @@
   {
    "t": "Mastering ServiceNow Automated Test Framework(ATF) with ITSM",
    "s": "real.discount"
+  },
+  {
+   "t": "Software Testing & QA Mastery: Practice Exams",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-14",
@@ -263,6 +267,11 @@
    "t": "Mastering ServiceNow Automated Test Framework(ATF) with ITSM",
    "o": "sent",
    "at": "2026-12-19T16:05+00:00"
+  },
+  "software-testing-qa-mastery-practice-exams|F71713CE78ABF13DC36D": {
+   "t": "Software Testing & QA Mastery: Practice Exams",
+   "o": "sent",
+   "at": "2026-12-20T16:10+00:00"
   }
  }
 }

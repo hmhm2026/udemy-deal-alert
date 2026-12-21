@@ -1,9 +1,9 @@
 {
  "health": {
   "realdiscount": {
-   "fails": 1,
+   "fails": 0,
    "alerted": false,
-   "last_error": "<urlopen error timed out>"
+   "last_error": ""
   },
   "courson": {
    "fails": 0,
@@ -21,7 +21,7 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 1,
+   "fails": 2,
    "alerted": false,
    "last_error": "HTTP 403 from idownloadcoupon.com"
   },
@@ -51,6 +51,10 @@
   },
   {
    "t": "ISTQB CT-AcT Acceptance Testing Practice Tests",
+   "s": "real.discount"
+  },
+  {
+   "t": "ISTQB  Exams for Certified Tester Foundation Level (CTFL)",
    "s": "real.discount"
   }
  ],
@@ -83,6 +87,11 @@
    "t": "ISTQB CT-AcT Acceptance Testing Practice Tests",
    "o": "sent",
    "at": "2026-12-21T07:15+00:00"
+  },
+  "istqb-exams-for-certified-tester-foundation-level-ctfl|FREE10": {
+   "t": "ISTQB  Exams for Certified Tester Foundation Level (CTFL)",
+   "o": "sent",
+   "at": "2026-12-21T08:00+00:00"
   }
  }
 }

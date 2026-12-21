@@ -140,6 +140,10 @@
   {
    "t": "AI Chatbot Testing for QA : Build a Complete Test Strategy",
    "s": "real.discount"
+  },
+  {
+   "t": "Atlassian JIRA+CONFLUENCE+Jira Agile Project Management",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-14",
@@ -281,6 +285,11 @@
    "t": "AI Chatbot Testing for QA : Build a Complete Test Strategy",
    "o": "sent",
    "at": "2026-12-20T18:45+00:00"
+  },
+  "what-is-jira-agile-project-management|211226_FREE": {
+   "t": "Atlassian JIRA+CONFLUENCE+Jira Agile Project Management",
+   "o": "sent",
+   "at": "2026-12-21T04:35+00:00"
   }
  }
 }

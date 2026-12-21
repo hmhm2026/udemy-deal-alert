@@ -108,6 +108,10 @@
   {
    "t": "APIs for Product Managers: A Hands-On Guide with Postman",
    "s": "real.discount"
+  },
+  {
+   "t": "Software QA & Automated Testing: Practice Exams",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-21",
@@ -209,6 +213,11 @@
    "t": "APIs for Product Managers: A Hands-On Guide with Postman",
    "o": "sent",
    "at": "2026-12-21T09:10+00:00"
+  },
+  "software-qa-automated-testing-practice-exams|847403CA141D32EADBCF": {
+   "t": "Software QA & Automated Testing: Practice Exams",
+   "o": "sent",
+   "at": "2026-12-21T13:45+00:00"
   }
  }
 }

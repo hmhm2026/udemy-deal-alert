@@ -144,6 +144,10 @@
   {
    "t": "Atlassian JIRA+CONFLUENCE+Jira Agile Project Management",
    "s": "real.discount"
+  },
+  {
+   "t": "Software Testing Fundamentals Manual Testing And Qa",
+   "s": "courson"
   }
  ],
  "last_summary": "2026-12-14",
@@ -290,6 +294,11 @@
    "t": "Atlassian JIRA+CONFLUENCE+Jira Agile Project Management",
    "o": "sent",
    "at": "2026-12-21T04:35+00:00"
+  },
+  "software-testing-fundamentals-manual-testing-and-qa|FREE100": {
+   "t": "Software Testing Fundamentals Manual Testing And Qa",
+   "o": "sent",
+   "at": "2026-12-21T05:40+00:00"
   }
  }
 }

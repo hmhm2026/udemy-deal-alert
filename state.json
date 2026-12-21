@@ -1,9 +1,9 @@
 {
  "health": {
   "realdiscount": {
-   "fails": 0,
+   "fails": 1,
    "alerted": false,
-   "last_error": ""
+   "last_error": "<urlopen error timed out>"
   },
   "courson": {
    "fails": 0,
@@ -21,9 +21,9 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 2,
+   "fails": 0,
    "alerted": false,
-   "last_error": "HTTP 403 from idownloadcoupon.com"
+   "last_error": ""
   },
   "telegram": {
    "fails": 0,
@@ -56,6 +56,22 @@
   {
    "t": "ISTQB  Exams for Certified Tester Foundation Level (CTFL)",
    "s": "real.discount"
+  },
+  {
+   "t": "Testng Advanced Practice Tests Certification Prep",
+   "s": "courson"
+  },
+  {
+   "t": "Istqb Ct Ai Certification Ai Testing Complete Prep 2026",
+   "s": "courson"
+  },
+  {
+   "t": "400+ Practice Questions & Full-Length Mock Exams | Advanced Penetration Testing ",
+   "s": "courson"
+  },
+  {
+   "t": "Comptia Penetration Testing Pentest Certification",
+   "s": "courson"
   }
  ],
  "last_summary": "2026-12-21",
@@ -92,6 +108,26 @@
    "t": "ISTQB  Exams for Certified Tester Foundation Level (CTFL)",
    "o": "sent",
    "at": "2026-12-21T08:00+00:00"
+  },
+  "testng-advanced-practice-tests-certification-prep|FREE10": {
+   "t": "Testng Advanced Practice Tests Certification Prep",
+   "o": "sent",
+   "at": "2026-12-21T08:05+00:00"
+  },
+  "istqb-ct-ai-certification-ai-testing-complete-prep-2026|FREE10": {
+   "t": "Istqb Ct Ai Certification Ai Testing Complete Prep 2026",
+   "o": "sent",
+   "at": "2026-12-21T08:05+00:00"
+  },
+  "certified-testing-professional|FREE10": {
+   "t": "400+ Practice Questions & Full-Length Mock Exams | Advanced Penetration Testing ",
+   "o": "sent",
+   "at": "2026-12-21T08:05+00:00"
+  },
+  "comptia-penetration-testing-pentest-certification|FREE10": {
+   "t": "Comptia Penetration Testing Pentest Certification",
+   "o": "sent",
+   "at": "2026-12-21T08:05+00:00"
   }
  }
 }

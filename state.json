@@ -36,7 +36,24 @@
    "last_error": ""
   }
  },
- "sent": [],
+ "sent": [
+  {
+   "t": "ISTQB CTAL-AT Advanced Agile Technical Tester Practice",
+   "s": "real.discount"
+  },
+  {
+   "t": "ISTQB CT-MAT Mobile Application Testing Practice Tests",
+   "s": "real.discount"
+  },
+  {
+   "t": "ISTQB CT-GenAI Testing with Generative AI Practice Tests",
+   "s": "real.discount"
+  },
+  {
+   "t": "ISTQB CT-AcT Acceptance Testing Practice Tests",
+   "s": "real.discount"
+  }
+ ],
  "last_summary": "2026-12-21",
  "kw_add": [],
  "kw_remove": [],
@@ -46,5 +63,26 @@
  "await_until": "",
  "min_rating": null,
  "min_students": null,
- "stats_refs": {}
+ "stats_refs": {
+  "istqb-ctal-at-advanced-agile-technical-tester-practice|FREE10": {
+   "t": "ISTQB CTAL-AT Advanced Agile Technical Tester Practice",
+   "o": "sent",
+   "at": "2026-12-21T07:15+00:00"
+  },
+  "istqb-ct-mat-mobile-application-testing-practice-tests|FREE10": {
+   "t": "ISTQB CT-MAT Mobile Application Testing Practice Tests",
+   "o": "sent",
+   "at": "2026-12-21T07:15+00:00"
+  },
+  "istqb-ct-genai-testing-with-generative-ai-practice-tests|FREE10": {
+   "t": "ISTQB CT-GenAI Testing with Generative AI Practice Tests",
+   "o": "sent",
+   "at": "2026-12-21T07:15+00:00"
+  },
+  "istqb-ct-act-acceptance-testing-practice-tests|FREE10": {
+   "t": "ISTQB CT-AcT Acceptance Testing Practice Tests",
+   "o": "sent",
+   "at": "2026-12-21T07:15+00:00"
+  }
+ }
 }

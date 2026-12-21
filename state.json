@@ -112,6 +112,14 @@
   {
    "t": "Software QA & Automated Testing: Practice Exams",
    "s": "real.discount"
+  },
+  {
+   "t": "ISTQB CTFL v4.0: 6 volledige proefexamens",
+   "s": "real.discount"
+  },
+  {
+   "t": "ISTQB Game Testing (CT-GaMe) v2.0: 6 Mock Exams",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-21",
@@ -218,6 +226,16 @@
    "t": "Software QA & Automated Testing: Practice Exams",
    "o": "sent",
    "at": "2026-12-21T13:45+00:00"
+  },
+  "istqb-ctfl-v40-6-volledige-proefexamens|D3E987400AA4EDEFEE89": {
+   "t": "ISTQB CTFL v4.0: 6 volledige proefexamens",
+   "o": "sent",
+   "at": "2026-12-21T15:55+00:00"
+  },
+  "istqb-game-testing-ct-game-v20-6-mock-exams|49C9E503F3431788B417": {
+   "t": "ISTQB Game Testing (CT-GaMe) v2.0: 6 Mock Exams",
+   "o": "sent",
+   "at": "2026-12-21T15:55+00:00"
   }
  }
 }

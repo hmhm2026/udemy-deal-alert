@@ -152,6 +152,14 @@
   {
    "t": "ISTQB CTAL-AT Advanced Agile Technical Tester Practice",
    "s": "real.discount"
+  },
+  {
+   "t": "ISTQB CT-GenAI Practice Tests 2026: 6 complete mock exams",
+   "s": "real.discount"
+  },
+  {
+   "t": "ISTQB Game Testing (CT-GaMe) v2.0: 6 Mock Exams",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-21",
@@ -308,6 +316,16 @@
    "t": "ISTQB CTAL-AT Advanced Agile Technical Tester Practice",
    "o": "sent",
    "at": "2026-12-23T12:55+00:00"
+  },
+  "istqb-ct-genai-practice-tests-2026-6-complete-mock-exams|FREE9FMGHQK8VQ": {
+   "t": "ISTQB CT-GenAI Practice Tests 2026: 6 complete mock exams",
+   "o": "sent",
+   "at": "2026-12-23T14:25+00:00"
+  },
+  "istqb-game-testing-ct-game-v20-6-mock-exams|FREE64XFYD4LNF": {
+   "t": "ISTQB Game Testing (CT-GaMe) v2.0: 6 Mock Exams",
+   "o": "sent",
+   "at": "2026-12-23T14:25+00:00"
   }
  }
 }

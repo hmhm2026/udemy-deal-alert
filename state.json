@@ -132,6 +132,10 @@
   {
    "t": "Become a QA Engineer with AI from Day One",
    "s": "real.discount"
+  },
+  {
+   "t": "Become a QA Engineer with AI from Day One",
+   "s": "telegram:Coursevania"
   }
  ],
  "last_summary": "2026-12-21",
@@ -263,6 +267,11 @@
    "t": "Become a QA Engineer with AI from Day One",
    "o": "sent",
    "at": "2026-12-23T08:10+00:00"
+  },
+  "tg:Coursevania/110055": {
+   "t": "Become a QA Engineer with AI from Day One",
+   "o": "sent",
+   "at": "2026-12-23T08:15+00:00"
   }
  }
 }

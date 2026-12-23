@@ -21,9 +21,9 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 0,
+   "fails": 1,
    "alerted": false,
-   "last_error": ""
+   "last_error": "HTTP 403 from idownloadcoupon.com"
   },
   "telegram": {
    "fails": 0,
@@ -136,6 +136,22 @@
   {
    "t": "Become a QA Engineer with AI from Day One",
    "s": "telegram:Coursevania"
+  },
+  {
+   "t": "ISTQB CT-AcT Acceptance Testing Practice Tests",
+   "s": "real.discount"
+  },
+  {
+   "t": "ISTQB CT-GenAI Testing with Generative AI Practice Tests",
+   "s": "real.discount"
+  },
+  {
+   "t": "ISTQB CT-MAT Mobile Application Testing Practice Tests",
+   "s": "real.discount"
+  },
+  {
+   "t": "ISTQB CTAL-AT Advanced Agile Technical Tester Practice",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-21",
@@ -272,6 +288,26 @@
    "t": "Become a QA Engineer with AI from Day One",
    "o": "sent",
    "at": "2026-12-23T08:15+00:00"
+  },
+  "istqb-ct-act-acceptance-testing-practice-tests|A8237B3CBA09CBC71972": {
+   "t": "ISTQB CT-AcT Acceptance Testing Practice Tests",
+   "o": "sent",
+   "at": "2026-12-23T12:55+00:00"
+  },
+  "istqb-ct-genai-testing-with-generative-ai-practice-tests|A91168A2BEEC00B17684": {
+   "t": "ISTQB CT-GenAI Testing with Generative AI Practice Tests",
+   "o": "sent",
+   "at": "2026-12-23T12:55+00:00"
+  },
+  "istqb-ct-mat-mobile-application-testing-practice-tests|3DDFE7CAD33C15CBE95C": {
+   "t": "ISTQB CT-MAT Mobile Application Testing Practice Tests",
+   "o": "sent",
+   "at": "2026-12-23T12:55+00:00"
+  },
+  "istqb-ctal-at-advanced-agile-technical-tester-practice|27A2F69DAF7C8D54E24C": {
+   "t": "ISTQB CTAL-AT Advanced Agile Technical Tester Practice",
+   "o": "sent",
+   "at": "2026-12-23T12:55+00:00"
   }
  }
 }

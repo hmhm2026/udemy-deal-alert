@@ -160,6 +160,10 @@
   {
    "t": "ISTQB Game Testing (CT-GaMe) v2.0: 6 Mock Exams",
    "s": "real.discount"
+  },
+  {
+   "t": "WiFi Hacking & Wireless Penetration Testing with Kali Linux",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-21",
@@ -331,6 +335,11 @@
    "t": "WiFi Hacking & Wireless Penetration Testing with Kali Linux",
    "o": "waiting",
    "at": "2026-12-23T15:15+00:00"
+  },
+  "wifi-hacking-wireless-penetration-testing|ADC07BD01E9546AF4151": {
+   "t": "WiFi Hacking & Wireless Penetration Testing with Kali Linux",
+   "o": "sent",
+   "at": "2026-12-23T15:30+00:00"
   }
  }
 }

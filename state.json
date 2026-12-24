@@ -1,9 +1,9 @@
 {
  "health": {
   "realdiscount": {
-   "fails": 1,
+   "fails": 0,
    "alerted": false,
-   "last_error": "<urlopen error timed out>"
+   "last_error": ""
   },
   "courson": {
    "fails": 0,
@@ -21,9 +21,9 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 1,
+   "fails": 0,
    "alerted": false,
-   "last_error": "HTTP 403 from idownloadcoupon.com"
+   "last_error": ""
   },
   "telegram": {
    "fails": 0,
@@ -180,6 +180,10 @@
   {
    "t": "Llm Evaluation Testing Monitoring",
    "s": "courson"
+  },
+  {
+   "t": "QA Automation Testing: Selenium, Cypress & API Exams",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-21",
@@ -376,6 +380,11 @@
    "t": "Llm Evaluation Testing Monitoring",
    "o": "sent",
    "at": "2026-12-24T04:45+00:00"
+  },
+  "qa-automation-testing-selenium-cypress-api-exams|16063DF21F6CCEC8E2E1": {
+   "t": "QA Automation Testing: Selenium, Cypress & API Exams",
+   "o": "sent",
+   "at": "2026-12-24T05:10+00:00"
   }
  }
 }

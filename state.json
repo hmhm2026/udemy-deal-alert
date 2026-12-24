@@ -1,9 +1,9 @@
 {
  "health": {
   "realdiscount": {
-   "fails": 0,
+   "fails": 1,
    "alerted": false,
-   "last_error": ""
+   "last_error": "<urlopen error timed out>"
   },
   "courson": {
    "fails": 0,
@@ -164,6 +164,10 @@
   {
    "t": "WiFi Hacking & Wireless Penetration Testing with Kali Linux",
    "s": "real.discount"
+  },
+  {
+   "t": "Aprende Python paso a paso y automatiza la extracción de datos web con Scraping,",
+   "s": "courson"
   }
  ],
  "last_summary": "2026-12-21",
@@ -340,6 +344,11 @@
    "t": "WiFi Hacking & Wireless Penetration Testing with Kali Linux",
    "o": "sent",
    "at": "2026-12-23T15:30+00:00"
+  },
+  "big-data-data-science-python-web-scraping-2019-achirou-alvaro-chirou|1C86F2D01EDA984613C4": {
+   "t": "Aprende Python paso a paso y automatiza la extracción de datos web con Scraping,",
+   "o": "sent",
+   "at": "2026-12-24T00:25+00:00"
   }
  }
 }

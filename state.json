@@ -168,6 +168,14 @@
   {
    "t": "Aprende Python paso a paso y automatiza la extracción de datos web con Scraping,",
    "s": "courson"
+  },
+  {
+   "t": "Testing Debugging Software Completo Walter Coto Alvaro Chirou",
+   "s": "courson"
+  },
+  {
+   "t": "E2E Playwright",
+   "s": "courson"
   }
  ],
  "last_summary": "2026-12-21",
@@ -349,6 +357,16 @@
    "t": "Aprende Python paso a paso y automatiza la extracción de datos web con Scraping,",
    "o": "sent",
    "at": "2026-12-24T00:25+00:00"
+  },
+  "testing-debugging-software-completo-walter-coto-alvaro-chirou|E513D164BE28110F8548": {
+   "t": "Testing Debugging Software Completo Walter Coto Alvaro Chirou",
+   "o": "sent",
+   "at": "2026-12-24T02:20+00:00"
+  },
+  "e2e-playwright|FOR_FREE": {
+   "t": "E2E Playwright",
+   "o": "sent",
+   "at": "2026-12-24T02:20+00:00"
   }
  }
 }

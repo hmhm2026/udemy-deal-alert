@@ -184,6 +184,10 @@
   {
    "t": "QA Automation Testing: Selenium, Cypress & API Exams",
    "s": "real.discount"
+  },
+  {
+   "t": "Jira Rich Filters in Action: Build Real-Time Agile Delivery Dashboards",
+   "s": "courson"
   }
  ],
  "last_summary": "2026-12-21",
@@ -385,6 +389,11 @@
    "t": "QA Automation Testing: Selenium, Cypress & API Exams",
    "o": "sent",
    "at": "2026-12-24T05:10+00:00"
+  },
+  "master-jira-rich-filters-advanced-reporting-dashboard|583EC76480B0064BF032": {
+   "t": "Jira Rich Filters in Action: Build Real-Time Agile Delivery Dashboards",
+   "o": "sent",
+   "at": "2026-12-24T07:15+00:00"
   }
  }
 }

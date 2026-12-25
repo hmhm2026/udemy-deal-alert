@@ -21,9 +21,9 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 1,
+   "fails": 0,
    "alerted": false,
-   "last_error": "HTTP 500 from idownloadcoupon.com"
+   "last_error": ""
   },
   "telegram": {
    "fails": 0,
@@ -200,6 +200,18 @@
   {
    "t": "Learn the Basics of IoT security and penetration testing of IoT devices with han",
    "s": "courson"
+  },
+  {
+   "t": "Playwright Automation Practice Exams 500 Questions 2026 New!",
+   "s": "real.discount"
+  },
+  {
+   "t": "Playwright Automation 200 Qns beginners Knowledge tests 2026",
+   "s": "real.discount"
+  },
+  {
+   "t": "ISTQB® Advanced Level Test Manager (CTAL-TM) v3.0 - 2026",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-21",
@@ -426,6 +438,21 @@
    "t": "Learn the Basics of IoT security and penetration testing of IoT devices with han",
    "o": "sent",
    "at": "2026-12-25T18:05+00:00"
+  },
+  "playwright-automation-500-architect-practice-exams-2026|DEC-FREE": {
+   "t": "Playwright Automation Practice Exams 500 Questions 2026 New!",
+   "o": "sent",
+   "at": "2026-12-25T18:35+00:00"
+  },
+  "playwright-automation-200-qns-beginners-knowledge-tests-2026|DEC-FREE": {
+   "t": "Playwright Automation 200 Qns beginners Knowledge tests 2026",
+   "o": "sent",
+   "at": "2026-12-25T18:35+00:00"
+  },
+  "istqb-advanced-level-test-manager-ctal-tm-v30-2026|DEC-FREE": {
+   "t": "ISTQB® Advanced Level Test Manager (CTAL-TM) v3.0 - 2026",
+   "o": "sent",
+   "at": "2026-12-25T18:35+00:00"
   }
  }
 }

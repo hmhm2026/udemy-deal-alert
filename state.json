@@ -192,6 +192,10 @@
   {
    "t": "Python Behave Bdd",
    "s": "courson"
+  },
+  {
+   "t": "Playwright + Codex + Git+JIRA: E2E Agentic Test Automation",
+   "s": "telegram:Coursevania"
   }
  ],
  "last_summary": "2026-12-21",
@@ -403,6 +407,11 @@
    "t": "Python Behave Bdd",
    "o": "sent",
    "at": "2026-12-24T11:35+00:00"
+  },
+  "tg:Coursevania/110537": {
+   "t": "Playwright + Codex + Git+JIRA: E2E Agentic Test Automation",
+   "o": "sent",
+   "at": "2026-12-25T05:15+00:00"
   }
  }
 }

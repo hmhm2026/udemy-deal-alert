@@ -1,9 +1,9 @@
 {
  "health": {
   "realdiscount": {
-   "fails": 4,
+   "fails": 0,
    "alerted": false,
-   "last_error": "<urlopen error timed out>"
+   "last_error": ""
   },
   "courson": {
    "fails": 0,
@@ -21,9 +21,9 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 1,
+   "fails": 0,
    "alerted": false,
-   "last_error": "HTTP 403 from idownloadcoupon.com"
+   "last_error": ""
   },
   "telegram": {
    "fails": 0,
@@ -196,6 +196,10 @@
   {
    "t": "Playwright + Codex + Git+JIRA: E2E Agentic Test Automation",
    "s": "telegram:Coursevania"
+  },
+  {
+   "t": "Learn the Basics of IoT security and penetration testing of IoT devices with han",
+   "s": "courson"
   }
  ],
  "last_summary": "2026-12-21",
@@ -417,6 +421,11 @@
    "t": "Practical IoT Security and Penetration testing for Beginners",
    "o": "waiting",
    "at": "2026-12-25T13:55+00:00"
+  },
+  "iot-security-beginners|A648890443731C4C35D6": {
+   "t": "Learn the Basics of IoT security and penetration testing of IoT devices with han",
+   "o": "sent",
+   "at": "2026-12-25T18:05+00:00"
   }
  }
 }

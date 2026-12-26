@@ -232,6 +232,10 @@
   {
    "t": "QA Automation & SDET: Master Technical Interviews",
    "s": "telegram:Coursevania"
+  },
+  {
+   "t": "AI Testing Assessment: ML, LLM and AI Safety Practice Test",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-21",
@@ -543,6 +547,11 @@
    "t": "QA Automation & SDET: Master Technical Interviews",
    "o": "sent",
    "at": "2026-12-26T15:55+00:00"
+  },
+  "ai-testing-assessment-ml-llm-and-ai-safety-practice-test|D192F32F5BC3097D354E": {
+   "t": "AI Testing Assessment: ML, LLM and AI Safety Practice Test",
+   "o": "sent",
+   "at": "2026-12-26T18:15+00:00"
   }
  }
 }

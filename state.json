@@ -21,9 +21,9 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 0,
+   "fails": 1,
    "alerted": false,
-   "last_error": ""
+   "last_error": "HTTP 403 from idownloadcoupon.com"
   },
   "telegram": {
    "fails": 0,
@@ -520,6 +520,11 @@
    "t": "Postman API Student Expert Certification Practice Tests",
    "o": "expired",
    "at": "2026-12-26T06:15+00:00"
+  },
+  "istqb-exams-for-certified-tester-foundation-level-ctfl|7E0F323FDD5BA97455BE": {
+   "t": "ISTQB  Exams for Certified Tester Foundation Level (CTFL)",
+   "o": "expired",
+   "at": "2026-12-26T09:25+00:00"
   }
  }
 }

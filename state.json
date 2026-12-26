@@ -1,9 +1,9 @@
 {
  "health": {
   "realdiscount": {
-   "fails": 0,
+   "fails": 1,
    "alerted": false,
-   "last_error": ""
+   "last_error": "<urlopen error timed out>"
   },
   "courson": {
    "fails": 0,
@@ -21,9 +21,9 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 0,
+   "fails": 1,
    "alerted": false,
-   "last_error": ""
+   "last_error": "HTTP 403 from idownloadcoupon.com"
   },
   "telegram": {
    "fails": 0,
@@ -216,6 +216,14 @@
   {
    "t": "Playwright CLI for AI Coding Agents: Hands-On",
    "s": "real.discount"
+  },
+  {
+   "t": "Loadrunner Performance Testing Cert Practice Tests",
+   "s": "courson"
+  },
+  {
+   "t": "Katalon Certified Professional Practice Tests",
+   "s": "courson"
   }
  ],
  "last_summary": "2026-12-21",
@@ -477,6 +485,16 @@
    "t": "k6 Performance Testing Certification Practice Tests",
    "o": "expired",
    "at": "2026-12-26T06:05+00:00"
+  },
+  "loadrunner-performance-testing-cert-practice-tests|C683F449046D0A252DF3": {
+   "t": "Loadrunner Performance Testing Cert Practice Tests",
+   "o": "sent",
+   "at": "2026-12-26T06:10+00:00"
+  },
+  "katalon-certified-professional-practice-tests|0867EDA3925225D8F123": {
+   "t": "Katalon Certified Professional Practice Tests",
+   "o": "sent",
+   "at": "2026-12-26T06:10+00:00"
   }
  }
 }

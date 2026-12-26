@@ -224,6 +224,10 @@
   {
    "t": "Katalon Certified Professional Practice Tests",
    "s": "courson"
+  },
+  {
+   "t": "QA Automation & SDET: Master Technical Interviews",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-21",
@@ -525,6 +529,11 @@
    "t": "ISTQB  Exams for Certified Tester Foundation Level (CTFL)",
    "o": "expired",
    "at": "2026-12-26T09:25+00:00"
+  },
+  "qa-automation-sdet-master-technical-interviews|C6485A1D30CFAA0EBDA6": {
+   "t": "QA Automation & SDET: Master Technical Interviews",
+   "o": "sent",
+   "at": "2026-12-26T15:50+00:00"
   }
  }
 }

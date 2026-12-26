@@ -1,9 +1,9 @@
 {
  "health": {
   "realdiscount": {
-   "fails": 1,
+   "fails": 0,
    "alerted": false,
-   "last_error": "<urlopen error timed out>"
+   "last_error": ""
   },
   "courson": {
    "fails": 0,
@@ -21,9 +21,9 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 1,
+   "fails": 0,
    "alerted": false,
-   "last_error": "HTTP 403 from idownloadcoupon.com"
+   "last_error": ""
   },
   "telegram": {
    "fails": 0,
@@ -495,6 +495,31 @@
    "t": "Katalon Certified Professional Practice Tests",
    "o": "sent",
    "at": "2026-12-26T06:10+00:00"
+  },
+  "testng-advanced-practice-tests-certification-prep|F98E769191480624D861": {
+   "t": "TestNG Advanced: Practice Tests & Certification Prep",
+   "o": "expired",
+   "at": "2026-12-26T06:15+00:00"
+  },
+  "selenium-webdriver-certified-professional-practice-tests|4CCE65A25C112FF142D2": {
+   "t": "Selenium WebDriver Certified Professional Practice Tests",
+   "o": "expired",
+   "at": "2026-12-26T06:15+00:00"
+  },
+  "robot-framework-rcptt-certification-practice-exam-prep|774595E345F466EE550D": {
+   "t": "Robot Framework RCPTT Certification: Practice Exam Prep",
+   "o": "expired",
+   "at": "2026-12-26T06:15+00:00"
+  },
+  "postman-api-test-automation-cert-practice-tests|920850474A4115C00095": {
+   "t": "Postman API Test Automation Cert Practice Tests",
+   "o": "expired",
+   "at": "2026-12-26T06:15+00:00"
+  },
+  "postman-api-student-expert-certification-practice-tests|D438311E73981FB740C3": {
+   "t": "Postman API Student Expert Certification Practice Tests",
+   "o": "expired",
+   "at": "2026-12-26T06:15+00:00"
   }
  }
 }

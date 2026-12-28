@@ -36,7 +36,12 @@
    "last_error": ""
   }
  },
- "sent": [],
+ "sent": [
+  {
+   "t": "Software Testing & QA Mastery: Practice Exams",
+   "s": "real.discount"
+  }
+ ],
  "last_summary": "2026-12-28",
  "kw_add": [],
  "kw_remove": [],
@@ -46,5 +51,11 @@
  "await_until": "",
  "min_rating": null,
  "min_students": null,
- "stats_refs": {}
+ "stats_refs": {
+  "software-testing-qa-mastery-practice-exams|F32786BCF39CE81A939A": {
+   "t": "Software Testing & QA Mastery: Practice Exams",
+   "o": "sent",
+   "at": "2026-12-28T08:50+00:00"
+  }
+ }
 }

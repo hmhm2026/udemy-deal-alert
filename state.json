@@ -1,9 +1,9 @@
 {
  "health": {
   "realdiscount": {
-   "fails": 1,
+   "fails": 0,
    "alerted": false,
-   "last_error": "<urlopen error timed out>"
+   "last_error": ""
   },
   "courson": {
    "fails": 0,
@@ -235,6 +235,30 @@
   },
   {
    "t": "AI Testing Assessment: ML, LLM and AI Safety Practice Test",
+   "s": "real.discount"
+  },
+  {
+   "t": "C# Test Automation Engineer - from Zero to Hero",
+   "s": "real.discount"
+  },
+  {
+   "t": "Java Test Automation Engineer - from Zero to Hero",
+   "s": "real.discount"
+  },
+  {
+   "t": "Selenium in C# - Setup Simple Test Automation Framework",
+   "s": "real.discount"
+  },
+  {
+   "t": "TDD, CI/CD, Pair Programming & Other XP Practices for Devs",
+   "s": "real.discount"
+  },
+  {
+   "t": "JUnit 5, Mockito, PowerMock, TDD, BDD & ATTD",
+   "s": "real.discount"
+  },
+  {
+   "t": "Defect Management & QA Reporting: Metrics & KPIs",
    "s": "real.discount"
   }
  ],
@@ -552,6 +576,36 @@
    "t": "AI Testing Assessment: ML, LLM and AI Safety Practice Test",
    "o": "sent",
    "at": "2026-12-26T18:15+00:00"
+  },
+  "csharp-test-automation-engineer-from-zero-to-hero|NOVEMBERFREE22026": {
+   "t": "C# Test Automation Engineer - from Zero to Hero",
+   "o": "sent",
+   "at": "2026-12-28T01:45+00:00"
+  },
+  "java-test-automation-engineer-from-zero-to-hero|NOVEMBERFREE22026": {
+   "t": "Java Test Automation Engineer - from Zero to Hero",
+   "o": "sent",
+   "at": "2026-12-28T01:45+00:00"
+  },
+  "selenium-in-c-sharp-taf-for-beginners-learnit|NOVEMBERFREE22026": {
+   "t": "Selenium in C# - Setup Simple Test Automation Framework",
+   "o": "sent",
+   "at": "2026-12-28T01:45+00:00"
+  },
+  "xp-techniques-learnit|NOVEMBERFREE22026": {
+   "t": "TDD, CI/CD, Pair Programming & Other XP Practices for Devs",
+   "o": "sent",
+   "at": "2026-12-28T01:45+00:00"
+  },
+  "testing-for-developers|NOVEMBERFREE22026": {
+   "t": "JUnit 5, Mockito, PowerMock, TDD, BDD & ATTD",
+   "o": "sent",
+   "at": "2026-12-28T01:45+00:00"
+  },
+  "test-metrics-kpis-learnit|NOVEMBERFREE22026": {
+   "t": "Defect Management & QA Reporting: Metrics & KPIs",
+   "o": "sent",
+   "at": "2026-12-28T01:45+00:00"
   }
  }
 }

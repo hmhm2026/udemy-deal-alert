@@ -21,9 +21,9 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 1,
+   "fails": 0,
    "alerted": false,
-   "last_error": "HTTP 403 from idownloadcoupon.com"
+   "last_error": ""
   },
   "telegram": {
    "fails": 0,
@@ -48,6 +48,10 @@
   {
    "t": "Selenium Webdriver with Java & TestNG Testing Framework",
    "s": "telegram:Coursevania"
+  },
+  {
+   "t": "Software QA & Automated Testing: Practice Exams",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-28",
@@ -74,6 +78,11 @@
    "t": "Selenium Webdriver with Java & TestNG Testing Framework",
    "o": "sent",
    "at": "2026-12-29T05:10+00:00"
+  },
+  "software-qa-automated-testing-practice-exams|744404C535FBE51B8239": {
+   "t": "Software QA & Automated Testing: Practice Exams",
+   "o": "sent",
+   "at": "2026-12-29T05:55+00:00"
   }
  }
 }

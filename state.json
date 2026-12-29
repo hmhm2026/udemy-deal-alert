@@ -44,6 +44,10 @@
   {
    "t": "Selenium Webdriver with Java & TestNG Testing Framework",
    "s": "real.discount"
+  },
+  {
+   "t": "Selenium Webdriver with Java & TestNG Testing Framework",
+   "s": "telegram:Coursevania"
   }
  ],
  "last_summary": "2026-12-28",
@@ -65,6 +69,11 @@
    "t": "Selenium Webdriver with Java & TestNG Testing Framework",
    "o": "sent",
    "at": "2026-12-29T05:05+00:00"
+  },
+  "tg:Coursevania/111779": {
+   "t": "Selenium Webdriver with Java & TestNG Testing Framework",
+   "o": "sent",
+   "at": "2026-12-29T05:10+00:00"
   }
  }
 }

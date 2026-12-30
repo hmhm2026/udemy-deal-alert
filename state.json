@@ -52,6 +52,10 @@
   {
    "t": "Software QA & Automated Testing: Practice Exams",
    "s": "real.discount"
+  },
+  {
+   "t": "Design & Develop Test Framework With Playwright, Pytest",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-28",
@@ -83,6 +87,11 @@
    "t": "Software QA & Automated Testing: Practice Exams",
    "o": "sent",
    "at": "2026-12-29T05:55+00:00"
+  },
+  "test-framework-playwright-pytest|95434A60D968EC4D4D2E": {
+   "t": "Design & Develop Test Framework With Playwright, Pytest",
+   "o": "sent",
+   "at": "2026-12-30T12:05+00:00"
   }
  }
 }

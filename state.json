@@ -60,6 +60,10 @@
   {
    "t": "Istqb Ctfl Simulados Por Capitulo Portugues Brasil",
    "s": "courson"
+  },
+  {
+   "t": "Advanced Level Technical Test Analyst Ctal Tta Exams",
+   "s": "courson"
   }
  ],
  "last_summary": "2026-12-28",
@@ -106,6 +110,11 @@
    "t": "Advanced Level Technical Test Analyst (CTAL-TTA) Exams",
    "o": "waiting",
    "at": "2026-12-31T09:15+00:00"
+  },
+  "advanced-level-technical-test-analyst-ctal-tta-exams|95A27D93ABCA02732D7B": {
+   "t": "Advanced Level Technical Test Analyst Ctal Tta Exams",
+   "o": "sent",
+   "at": "2026-12-31T12:05+00:00"
   }
  }
 }

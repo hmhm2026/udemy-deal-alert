@@ -21,9 +21,9 @@
    "last_error": ""
   },
   "idownloadcoupon": {
-   "fails": 1,
+   "fails": 0,
    "alerted": false,
-   "last_error": "HTTP 403 from idownloadcoupon.com"
+   "last_error": ""
   },
   "telegram": {
    "fails": 0,
@@ -101,6 +101,11 @@
    "t": "Istqb Ctfl Simulados Por Capitulo Portugues Brasil",
    "o": "sent",
    "at": "2026-12-30T18:35+00:00"
+  },
+  "discudemy:advanced-level-technical-test-analyst-ctal-tta-exams": {
+   "t": "Advanced Level Technical Test Analyst (CTAL-TTA) Exams",
+   "o": "waiting",
+   "at": "2026-12-31T09:15+00:00"
   }
  }
 }

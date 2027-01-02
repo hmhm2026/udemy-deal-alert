@@ -68,6 +68,18 @@
   {
    "t": "SDET: Automation Testing from Scratch - Complete Guide",
    "s": "real.discount"
+  },
+  {
+   "t": "TDD, CI/CD, Pair Programming & Other XP Practices for Devs",
+   "s": "real.discount"
+  },
+  {
+   "t": "JUnit 5, Mockito, PowerMock, TDD, BDD & ATTD",
+   "s": "real.discount"
+  },
+  {
+   "t": "Defect Management & QA Reporting: Metrics & KPIs",
+   "s": "real.discount"
   }
  ],
  "last_summary": "2026-12-28",
@@ -124,6 +136,21 @@
    "t": "SDET: Automation Testing from Scratch - Complete Guide",
    "o": "sent",
    "at": "2027-01-02T01:30+00:00"
+  },
+  "xp-techniques-learnit|DECEMBERFREE2026": {
+   "t": "TDD, CI/CD, Pair Programming & Other XP Practices for Devs",
+   "o": "sent",
+   "at": "2027-01-02T01:33+00:00"
+  },
+  "testing-for-developers|DECEMBERFREE2026": {
+   "t": "JUnit 5, Mockito, PowerMock, TDD, BDD & ATTD",
+   "o": "sent",
+   "at": "2027-01-02T01:33+00:00"
+  },
+  "test-metrics-kpis-learnit|DECEMBERFREE2026": {
+   "t": "Defect Management & QA Reporting: Metrics & KPIs",
+   "o": "sent",
+   "at": "2027-01-02T01:33+00:00"
   }
  }
 }

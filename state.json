@@ -31,9 +31,9 @@
    "last_error": ""
   },
   "comidoc": {
-   "fails": 32,
-   "alerted": true,
-   "last_error": "returned 0 items"
+   "fails": 0,
+   "alerted": false,
+   "last_error": ""
   }
  },
  "sent": [
@@ -187,6 +187,11 @@
    "t": "Selenium in C# - Setup Simple Test Automation Framework",
    "o": "sent",
    "at": "2027-01-02T01:35+00:00"
+  },
+  "ai-driven-agentic-qa-testing-with-playwright-and-cursor-ai|": {
+   "t": "AI-Driven & Agentic QA Testing with Playwright and Cursor AI",
+   "o": "waiting",
+   "at": "2027-01-02T08:55+00:00"
   }
  }
 }
